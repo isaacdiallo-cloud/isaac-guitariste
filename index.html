@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Isaac Diallo - Guitariste</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <div class="logo">Isaac Diallo</div>
+    <ul>
+        <li><a href="#home">Accueil</a></li>
+        <li><a href="#about">À propos</a></li>
+        <li><a href="#music">Musique</a></li>
+        <li><a href="#gallery">Galerie</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<header id="home" class="parallax" style="background-image: url('hero.jpg');">
+    <div class="hero-content">
+        <h1>Isaac Diallo</h1>
+        <p>Guitariste Passionné | Gospel & Musique du Monde</p>
+        <a href="#contact" class="btn btn-animated">Contactez-moi</a>
+    </div>
+</header>
+
+<section id="about">
+    <h2>À propos de moi</h2>
+    <p>Bonjour ! Je suis Isaac Diallo, guitariste depuis l'enfance. Je crée des mélodies inspirantes et partage ma passion pour la musique avec le monde. Mon style mélange gospel, blues.</p>
+</section>
+
+<section id="music" class="parallax" style="background-image: url('music-bg.jpg');">
+    <h2>Mes performances</h2>
+
+    <!-- ======= Lecteur audio avancé ======= -->
+    <div class="audio-player">
+        <div class="track-info">
+            <p id="track-title">Titre du morceau</p>
+        </div>
+        <audio id="audio" src="morceau1.mp3"></audio>
+        <div class="controls">
+            <button id="prev">⏮</button>
+            <button id="play">▶️</button>
+            <button id="next">⏭</button>
+        </div>
+        <div class="progress-container">
+            <div id="progress"></div>
+        </div>
+    </div>
+
+    <div class="videos">
+        <iframe src="https://www.youtube.com/embed/ton_video_id1" frameborder="0" allowfullscreen></iframe>
+        <iframe src="https://www.youtube.com/embed/ton_video_id2" frameborder="0" allowfullscreen></iframe>
+    </div>
+</section>
+
+<section id="gallery">
+    <h2>Galerie</h2>
+    <div class="photos">
+        <img src="photo1.jpg" alt="Concert 1">
+        <img src="photo2.jpg" alt="Concert 2">
+        <img src="photo3.jpg" alt="Session studio">
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contactez-moi</h2>
+    <form action="mailto:tonemail@example.com" method="post" enctype="text/plain">
+        <input type="text" name="name" placeholder="Votre nom" required>
+        <input type="email" name="email" placeholder="Votre email" required>
+        <textarea name="message" placeholder="Votre message" required></textarea>
+        <button type="submit" class="btn btn-animated">Envoyer</button>
+    </form>
+</section>
+
+<footer>
+    <p>&copy; 2026 Isaac Diallo | Tous droits réservés</p>
+    <div class="socials">
+        <a href="#">YouTube</a>
+        <a href="#">Instagram</a>
+        <a href="#">Facebook</a>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
